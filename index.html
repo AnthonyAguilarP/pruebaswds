@@ -1,0 +1,792 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fernando & Sons Auto Repair Inc | Expert Auto Mechanics in St Paul, MN</title>
+    <meta name="description" content="Fernando & Sons Auto Repair Inc - Your trusted auto mechanic in St Paul, MN. Expert car repair services including brakes, engine diagnostics, oil changes & more. Call +1 651-788-7899">
+    <meta name="keywords" content="auto repair, car mechanic, St Paul MN, brake repair, engine repair, oil change, Fernando auto repair, Snelling Ave mechanic">
+    <meta name="author" content="Fernando & Sons Auto Repair Inc">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://fernandoautorepair.com/">
+    <meta property="og:title" content="Fernando & Sons Auto Repair Inc | St Paul's Trusted Mechanics">
+    <meta property="og:description" content="Expert auto repair services in St Paul, MN. Family-owned since 1998. Call +1 651-788-7899">
+    <meta property="og:image" content="./images/shop-front.jpg">
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:title" content="Fernando & Sons Auto Repair Inc">
+    <meta property="twitter:description" content="Expert auto repair services in St Paul, MN">
+    
+    <!-- Local Business Schema -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "AutoRepair",
+        "name": "Fernando & Sons Auto Repair Inc",
+        "image": "./images/shop-front.jpg",
+        "telephone": "+1-651-788-7899",
+        "email": "vfernandoautos@gmail.com",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "670 Snelling Ave N",
+            "addressLocality": "St Paul",
+            "addressRegion": "MN",
+            "postalCode": "55104",
+            "addressCountry": "US"
+        },
+        "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": 44.9648,
+            "longitude": -93.1670
+        },
+        "url": "https://fernandoautorepair.com",
+        "priceRange": "$$",
+        "openingHoursSpecification": [
+            {
+                "@type": "OpeningHoursSpecification",
+                "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+                "opens": "08:00",
+                "closes": "18:00"
+            },
+            {
+                "@type": "OpeningHoursSpecification",
+                "dayOfWeek": "Saturday",
+                "opens": "09:00",
+                "closes": "14:00"
+            }
+        ],
+        "paymentAccepted": "Cash, Check, Zelle",
+        "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "4.9",
+            "reviewCount": "247"
+        }
+    }
+    </script>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Bebas+Neue&display=swap" rel="stylesheet">
+    
+    <!-- GSAP -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="loader">
+            <div class="gear">⚙</div>
+            <p>Loading...</p>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">
+                <div class="logo-icon">
+                    <svg viewBox="0 0 50 50" fill="none">
+                        <circle cx="25" cy="25" r="23" stroke="currentColor" stroke-width="2"/>
+                        <circle cx="25" cy="25" r="8" fill="currentColor"/>
+                        <path d="M25 2 L25 12 M25 38 L25 48 M2 25 L12 25 M38 25 L48 25" stroke="currentColor" stroke-width="2"/>
+                    </svg>
+                </div>
+                <span class="logo-text">Fernando & Sons</span>
+            </a>
+            
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#reviews">Reviews</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            
+            <a href="tel:+16517887899" class="nav-cta">
+                <span class="phone-icon">📞</span>
+                Call Now
+            </a>
+            
+            <button class="mobile-toggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-bg">
+            <div class="hero-overlay"></div>
+            <video autoplay muted loop playsinline class="hero-video">
+                <source src="https://assets.mixkit.co/videos/preview/mixkit-mechanic-checking-the-engine-of-a-car-43590-large.mp4" type="video/mp4">
+            </video>
+        </div>
+        
+        <div class="hero-content">
+            <div class="hero-badge">
+                <span class="pulse"></span>
+                Trusted Since 1998
+            </div>
+            
+            <h1 class="hero-title">
+                <span class="title-line">Expert Auto</span>
+                <span class="title-line title-accent">Repair</span>
+                <span class="title-line">You Can Trust</span>
+            </h1>
+            
+            <p class="hero-subtitle">
+                Family-owned auto repair shop in St Paul, MN. We provide honest, reliable service for all makes and models.
+            </p>
+            
+            <div class="hero-ctas">
+                <a href="tel:+16517887899" class="btn btn-primary">
+                    <span>Get Free Estimate</span>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M5 12h14M12 5l7 7-7 7"/>
+                    </svg>
+                </a>
+                <a href="#services" class="btn btn-secondary">
+                    View Services
+                </a>
+            </div>
+            
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-number" data-count="25">0</span>
+                    <span class="stat-label">Years Experience</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <span class="stat-number" data-count="5000">0</span>
+                    <span class="stat-label">Happy Customers</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <span class="stat-number" data-count="100">0</span>
+                    <span class="stat-label">% Satisfaction</span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="scroll-indicator">
+            <span>Scroll</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- Trust Badges -->
+    <section class="trust-section">
+        <div class="container">
+            <div class="trust-grid">
+                <div class="trust-item">
+                    <div class="trust-icon">🏆</div>
+                    <span>ASE Certified</span>
+                </div>
+                <div class="trust-item">
+                    <div class="trust-icon">⭐</div>
+                    <span>5-Star Rated</span>
+                </div>
+                <div class="trust-item">
+                    <div class="trust-icon">🛡️</div>
+                    <span>Warranty Service</span>
+                </div>
+                <div class="trust-item">
+                    <div class="trust-icon">💰</div>
+                    <span>Fair Pricing</span>
+                </div>
+                <div class="trust-item">
+                    <div class="trust-icon">🔧</div>
+                    <span>All Makes & Models</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">What We Do</span>
+                <h2 class="section-title">Our Services</h2>
+                <p class="section-subtitle">Complete auto repair and maintenance services for your vehicle</p>
+            </div>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 64 64" fill="none">
+                            <circle cx="32" cy="32" r="28" stroke="currentColor" stroke-width="2"/>
+                            <circle cx="32" cy="32" r="12" stroke="currentColor" stroke-width="2"/>
+                            <circle cx="32" cy="32" r="4" fill="currentColor"/>
+                        </svg>
+                    </div>
+                    <h3>Brake Service</h3>
+                    <p>Complete brake inspection, repair and replacement. Pads, rotors, calipers and brake fluid service.</p>
+                    <a href="#contact" class="service-link">Learn More →</a>
+                </div>
+                
+                <div class="service-card featured">
+                    <div class="featured-badge">Most Popular</div>
+                    <div class="service-icon">
+                        <svg viewBox="0 0 64 64" fill="none">
+                            <rect x="8" y="20" width="48" height="24" rx="4" stroke="currentColor" stroke-width="2"/>
+                            <circle cx="20" cy="32" r="6" stroke="currentColor" stroke-width="2"/>
+                            <circle cx="44" cy="32" r="6" stroke="currentColor" stroke-width="2"/>
+                            <path d="M26 32h12" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <h3>Engine Diagnostics</h3>
+                    <p>Advanced computer diagnostics to identify and fix engine problems. Check engine light specialists.</p>
+                    <a href="#contact" class="service-link">Learn More →</a>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 64 64" fill="none">
+                            <path d="M32 8v48M16 24h32M16 40h32" stroke="currentColor" stroke-width="2"/>
+                            <circle cx="32" cy="32" r="24" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <h3>Oil Change</h3>
+                    <p>Quick and affordable oil changes with quality synthetic and conventional oils. Filter included.</p>
+                    <a href="#contact" class="service-link">Learn More →</a>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 64 64" fill="none">
+                            <rect x="12" y="24" width="40" height="20" rx="2" stroke="currentColor" stroke-width="2"/>
+                            <path d="M8 32h4M52 32h4" stroke="currentColor" stroke-width="2"/>
+                            <path d="M20 28v8M28 28v8M36 28v8M44 28v8" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <h3>Battery Service</h3>
+                    <p>Battery testing, replacement and charging system inspection. Jump start assistance available.</p>
+                    <a href="#contact" class="service-link">Learn More →</a>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 64 64" fill="none">
+                            <circle cx="32" cy="32" r="20" stroke="currentColor" stroke-width="2"/>
+                            <circle cx="32" cy="32" r="8" fill="currentColor"/>
+                            <path d="M32 12v8M32 44v8M12 32h8M44 32h8" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <h3>Tire Service</h3>
+                    <p>Tire rotation, balancing, repair and replacement. Wheel alignment and TPMS service.</p>
+                    <a href="#contact" class="service-link">Learn More →</a>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 64 64" fill="none">
+                            <path d="M16 48L32 16L48 48H16Z" stroke="currentColor" stroke-width="2"/>
+                            <path d="M32 36v8M32 28v4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <h3>AC & Heating</h3>
+                    <p>Air conditioning repair, recharge and heating system service. Stay comfortable year-round.</p>
+                    <a href="#contact" class="service-link">Learn More →</a>
+                </div>
+            </div>
+            
+            <div class="services-cta">
+                <p>Don't see what you need?</p>
+                <a href="tel:+16517887899" class="btn btn-outline">Call Us for Custom Service</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-images">
+                    <div class="about-img-main">
+                        <img src="/placeholder.svg?height=500&width=600" alt="Fernando & Sons Auto Repair Shop">
+                    </div>
+                    <div class="about-img-secondary">
+                        <img src="/placeholder.svg?height=300&width=400" alt="Expert mechanics at work">
+                    </div>
+                    <div class="experience-badge">
+                        <span class="exp-number">25+</span>
+                        <span class="exp-text">Years of Excellence</span>
+                    </div>
+                </div>
+                
+                <div class="about-content">
+                    <span class="section-tag">About Us</span>
+                    <h2 class="section-title">Your Trusted Neighborhood Mechanics</h2>
+                    
+                    <p class="about-lead">
+                        Fernando & Sons Auto Repair Inc has been serving the St Paul community since 1998. 
+                        As a family-owned business, we treat every customer like family.
+                    </p>
+                    
+                    <p>
+                        Our team of ASE-certified technicians combines decades of experience with the latest 
+                        diagnostic technology to keep your vehicle running at its best. We believe in honest 
+                        assessments, transparent pricing, and quality workmanship.
+                    </p>
+                    
+                    <div class="about-features">
+                        <div class="feature">
+                            <div class="feature-icon">✓</div>
+                            <span>Factory-Trained Technicians</span>
+                        </div>
+                        <div class="feature">
+                            <div class="feature-icon">✓</div>
+                            <span>State-of-the-Art Equipment</span>
+                        </div>
+                        <div class="feature">
+                            <div class="feature-icon">✓</div>
+                            <span>Honest & Transparent Pricing</span>
+                        </div>
+                        <div class="feature">
+                            <div class="feature-icon">✓</div>
+                            <span>12-Month/12,000-Mile Warranty</span>
+                        </div>
+                    </div>
+                    
+                    <a href="#contact" class="btn btn-primary">
+                        Schedule Service
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M5 12h14M12 5l7 7-7 7"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Our Work</span>
+                <h2 class="section-title">See Our Shop in Action</h2>
+            </div>
+            
+            <div class="gallery-grid">
+                <div class="gallery-item large">
+                    <img src="/placeholder.svg?height=600&width=800" alt="Brake inspection">
+                    <div class="gallery-overlay">
+                        <span>Brake Service</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="/placeholder.svg?height=400&width=500" alt="Engine repair">
+                    <div class="gallery-overlay">
+                        <span>Engine Work</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="/placeholder.svg?height=400&width=500" alt="Vehicle on lift">
+                    <div class="gallery-overlay">
+                        <span>Full Service</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="/placeholder.svg?height=400&width=500" alt="Diagnostics">
+                    <div class="gallery-overlay">
+                        <span>Diagnostics</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="/placeholder.svg?height=400&width=500" alt="Our shop">
+                    <div class="gallery-overlay">
+                        <span>Our Facility</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section id="reviews" class="reviews-section">
+        <div class="container">
+            <div class="section-header light">
+                <span class="section-tag">Testimonials</span>
+                <h2 class="section-title">What Our Customers Say</h2>
+                <div class="rating-summary">
+                    <div class="stars">★★★★★</div>
+                    <span>4.9 out of 5 based on 247 reviews</span>
+                </div>
+            </div>
+            
+            <div class="reviews-slider">
+                <div class="reviews-track">
+                    <div class="review-card">
+                        <div class="review-stars">★★★★★</div>
+                        <p class="review-text">
+                            "Absolutely the best auto shop in St Paul! Fernando and his team diagnosed my car issue 
+                            when two other shops couldn't. Fair prices and honest service. I won't go anywhere else!"
+                        </p>
+                        <div class="review-author">
+                            <div class="author-avatar">JM</div>
+                            <div class="author-info">
+                                <strong>John Martinez</strong>
+                                <span>Toyota Camry Owner</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="review-card">
+                        <div class="review-stars">★★★★★</div>
+                        <p class="review-text">
+                            "These guys saved me from an expensive repair at the dealership. They fixed my transmission 
+                            issue for half the quoted price. Professional, fast, and trustworthy!"
+                        </p>
+                        <div class="review-author">
+                            <div class="author-avatar">SK</div>
+                            <div class="author-info">
+                                <strong>Sarah Kim</strong>
+                                <span>Honda Accord Owner</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="review-card">
+                        <div class="review-stars">★★★★★</div>
+                        <p class="review-text">
+                            "Family-owned business that treats you like family. They've been maintaining my fleet of 
+                            work vehicles for 10 years. Always reliable and always fair."
+                        </p>
+                        <div class="review-author">
+                            <div class="author-avatar">RJ</div>
+                            <div class="author-info">
+                                <strong>Robert Johnson</strong>
+                                <span>Business Fleet Owner</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="review-card">
+                        <div class="review-stars">★★★★★</div>
+                        <p class="review-text">
+                            "Brought my vintage Mustang here for restoration work. The attention to detail was incredible. 
+                            They truly care about their craft and it shows in every job."
+                        </p>
+                        <div class="review-author">
+                            <div class="author-avatar">ML</div>
+                            <div class="author-info">
+                                <strong>Mike Lawrence</strong>
+                                <span>Classic Car Enthusiast</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="reviews-cta">
+                <a href="https://share.google/I5aT7TJrcHEhqlMSD" target="_blank" rel="noopener" class="btn btn-outline-light">
+                    See All Google Reviews
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+                        <polyline points="15,3 21,3 21,9"/>
+                        <line x1="10" y1="14" x2="21" y2="3"/>
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map & Location Section -->
+    <section id="location" class="location-section">
+        <div class="container">
+            <div class="location-grid">
+                <div class="location-info">
+                    <span class="section-tag">Find Us</span>
+                    <h2 class="section-title">Visit Our Shop</h2>
+                    
+                    <div class="location-details">
+                        <div class="detail-item">
+                            <div class="detail-icon">📍</div>
+                            <div class="detail-content">
+                                <strong>Address</strong>
+                                <p>670 Snelling Ave N<br>St Paul, MN 55104</p>
+                            </div>
+                        </div>
+                        
+                        <div class="detail-item">
+                            <div class="detail-icon">🕐</div>
+                            <div class="detail-content">
+                                <strong>Business Hours</strong>
+                                <p>Mon - Fri: 8:00 AM - 6:00 PM<br>Saturday: 9:00 AM - 2:00 PM<br>Sunday: Closed</p>
+                            </div>
+                        </div>
+                        
+                        <div class="detail-item">
+                            <div class="detail-icon">📞</div>
+                            <div class="detail-content">
+                                <strong>Phone</strong>
+                                <p><a href="tel:+16517887899">+1 (651) 788-7899</a></p>
+                            </div>
+                        </div>
+                        
+                        <div class="detail-item">
+                            <div class="detail-icon">✉️</div>
+                            <div class="detail-content">
+                                <strong>Email</strong>
+                                <p><a href="mailto:vfernandoautos@gmail.com">vfernandoautos@gmail.com</a></p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <a href="https://maps.google.com/?q=670+Snelling+Ave+N,+St+Paul,+MN+55104" 
+                       target="_blank" rel="noopener" class="btn btn-primary">
+                        Get Directions
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M5 12h14M12 5l7 7-7 7"/>
+                        </svg>
+                    </a>
+                </div>
+                
+                <div class="location-map">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2822.7474799098164!2d-93.16934968446379!3d44.96481497909824!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x87f62a7c1e8cd8d1%3A0x8e8e8e8e8e8e8e8e!2s670%20Snelling%20Ave%20N%2C%20St%20Paul%2C%20MN%2055104!5e0!3m2!1sen!2sus!4v1699999999999!5m2!1sen!2sus"
+                        width="100%" 
+                        height="100%" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade"
+                        title="Fernando & Sons Auto Repair Location">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-content">
+                    <span class="section-tag">Get In Touch</span>
+                    <h2 class="section-title">Ready to Schedule Your Service?</h2>
+                    <p>
+                        Call us today or fill out the form to request an appointment. 
+                        We'll get back to you within 24 hours.
+                    </p>
+                    
+                    <div class="payment-methods">
+                        <h4>Accepted Payment Methods</h4>
+                        <div class="payment-icons">
+                            <div class="payment-item">
+                                <div class="payment-icon">💵</div>
+                                <span>Cash</span>
+                            </div>
+                            <div class="payment-item">
+                                <div class="payment-icon">📝</div>
+                                <span>Check</span>
+                            </div>
+                            <div class="payment-item">
+                                <div class="payment-icon">💳</div>
+                                <span>Zelle</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="quick-contact">
+                        <a href="tel:+16517887899" class="quick-contact-btn phone">
+                            <span class="icon">📞</span>
+                            <div>
+                                <strong>Call Now</strong>
+                                <span>+1 (651) 788-7899</span>
+                            </div>
+                        </a>
+                        <a href="mailto:vfernandoautos@gmail.com" class="quick-contact-btn email">
+                            <span class="icon">✉️</span>
+                            <div>
+                                <strong>Email Us</strong>
+                                <span>vfernandoautos@gmail.com</span>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="contact-form-wrapper">
+                    <form id="contact-form" class="contact-form">
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" name="name" required placeholder="John Doe">
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="email">Email</label>
+                                <input type="email" id="email" name="email" required placeholder="john@example.com">
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Phone</label>
+                                <input type="tel" id="phone" name="phone" required placeholder="(651) 555-0123">
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="vehicle">Vehicle (Year, Make, Model)</label>
+                            <input type="text" id="vehicle" name="vehicle" placeholder="2020 Toyota Camry">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="service">Service Needed</label>
+                            <select id="service" name="service">
+                                <option value="">Select a service...</option>
+                                <option value="oil-change">Oil Change</option>
+                                <option value="brakes">Brake Service</option>
+                                <option value="engine">Engine Diagnostics</option>
+                                <option value="tires">Tire Service</option>
+                                <option value="ac">AC & Heating</option>
+                                <option value="battery">Battery Service</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Describe Your Issue</label>
+                            <textarea id="message" name="message" rows="4" placeholder="Tell us what's going on with your vehicle..."></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary btn-full">
+                            Request Appointment
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M5 12h14M12 5l7 7-7 7"/>
+                            </svg>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Banner -->
+    <section class="cta-banner">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Need Emergency Repairs?</h2>
+                <p>We offer same-day service for urgent repairs. Call now!</p>
+            </div>
+            <a href="tel:+16517887899" class="btn btn-light btn-large">
+                <span class="icon">📞</span>
+                Call +1 (651) 788-7899
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#home" class="logo">
+                        <div class="logo-icon">
+                            <svg viewBox="0 0 50 50" fill="none">
+                                <circle cx="25" cy="25" r="23" stroke="currentColor" stroke-width="2"/>
+                                <circle cx="25" cy="25" r="8" fill="currentColor"/>
+                                <path d="M25 2 L25 12 M25 38 L25 48 M2 25 L12 25 M38 25 L48 25" stroke="currentColor" stroke-width="2"/>
+                            </svg>
+                        </div>
+                        <span class="logo-text">Fernando & Sons</span>
+                    </a>
+                    <p>Your trusted neighborhood auto repair shop since 1998. Quality service, honest pricing.</p>
+                    
+                    <div class="social-links">
+                        <a href="https://share.google/I5aT7TJrcHEhqlMSD" target="_blank" rel="noopener" aria-label="Google Business">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"/>
+                                <path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/>
+                                <path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z"/>
+                                <path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"/>
+                            </svg>
+                        </a>
+                        <a href="mailto:vfernandoautos@gmail.com" aria-label="Email">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                                <polyline points="22,6 12,13 2,6"/>
+                            </svg>
+                        </a>
+                        <a href="tel:+16517887899" aria-label="Phone">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#reviews">Reviews</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#services">Brake Service</a></li>
+                        <li><a href="#services">Engine Diagnostics</a></li>
+                        <li><a href="#services">Oil Change</a></li>
+                        <li><a href="#services">Tire Service</a></li>
+                        <li><a href="#services">AC & Heating</a></li>
+                        <li><a href="#services">Battery Service</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-contact">
+                    <h4>Contact Info</h4>
+                    <ul>
+                        <li>
+                            <strong>Address:</strong><br>
+                            670 Snelling Ave N<br>
+                            St Paul, MN 55104
+                        </li>
+                        <li>
+                            <strong>Phone:</strong><br>
+                            <a href="tel:+16517887899">+1 (651) 788-7899</a>
+                        </li>
+                        <li>
+                            <strong>Email:</strong><br>
+                            <a href="mailto:vfernandoautos@gmail.com">vfernandoautos@gmail.com</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 Fernando & Sons Auto Repair Inc. All rights reserved.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top" class="back-to-top" aria-label="Back to top">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M18 15l-6-6-6 6"/>
+        </svg>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
